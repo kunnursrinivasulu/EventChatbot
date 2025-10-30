@@ -1,0 +1,21 @@
+<?page title="new page title" contentType="text/html;charset=UTF-8"?>
+<zk>
+	<window title="ChatBot" border="normal" height="90%" width="90%" apply="com.pg.zk.chatbot.ChatBot">
+		<vbox id="info" height="90%"></vbox>
+
+		<hbox>
+			<inputgroup>
+				UserName
+				<textbox id="username" />
+			</inputgroup>
+			<inputgroup>
+				Message
+				<textbox id="m1" />
+			</inputgroup>
+			<button id="s1">Send</button>
+
+		</hbox>
+
+
+	</window>
+</zk>
